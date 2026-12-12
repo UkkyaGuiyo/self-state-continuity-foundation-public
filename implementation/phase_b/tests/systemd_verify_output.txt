@@ -1,0 +1,3 @@
+motd-news.timer: Timer unit lacks value setting. Refusing.
+apt-daily.timer: Timer unit lacks value setting. Refusing.
+apt-daily-upgrade.timer: Timer unit lacks value setting. Refusing.

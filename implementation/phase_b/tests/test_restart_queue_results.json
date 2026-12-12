@@ -1,0 +1,243 @@
+{
+  "suite": "test_restart_queue",
+  "total": 47,
+  "passed": 47,
+  "all_pass": true,
+  "checks": [
+    {
+      "check": "R1 setup: 3 records before the crash",
+      "pass": true,
+      "detail": "records=3"
+    },
+    {
+      "check": "R1 appended observation is not registered twice",
+      "pass": true,
+      "detail": "count=1"
+    },
+    {
+      "check": "R1 unappended queued observation is appended exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R1 queued observation lands before the first fresh record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R1 rewritten queue no longer holds the duplicate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R2a setup: queue flushed and a fresh record landed",
+      "pass": true,
+      "detail": "records=4"
+    },
+    {
+      "check": "R2a fresh record inherits the queued payload's pulse_source state (queue-tail restoration)",
+      "pass": true,
+      "detail": "pulse_source=UNAVAILABLE/DEPLETION_CONFIRMED"
+    },
+    {
+      "check": "R2a the fresh pulse observation was an unexplained failure (no axis change of its own)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R2b setup: queue flushed and a fresh record landed",
+      "pass": true,
+      "detail": "records=4"
+    },
+    {
+      "check": "R2b fresh record's heartbeat advance is measured from the queued payload (115 - 110 = 5, not 115 - 100 = 15)",
+      "pass": true,
+      "detail": "advance=5"
+    },
+    {
+      "check": "R3 pending unparsable JSON: exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R3 pending unparsable JSON: explicit quarantined report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R3 pending unparsable JSON: no side effects (no log records, no pid file, queue untouched)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R3 pending JSON object, not a list: exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R3 pending JSON object, not a list: explicit quarantined report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R3 pending JSON object, not a list: no side effects (no log records, no pid file, queue untouched)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R3 control: missing pending file starts normally",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 setup: a monitor-written payload was captured",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 observation_id is a list: exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R4 observation_id is a list: explicit quarantined report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 observation_id is a list: no side effects (no log records, no pid file, queue untouched)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 observation_id missing: exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R4 observation_id missing: explicit quarantined report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 observation_id missing: no side effects (no log records, no pid file, queue untouched)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 resources is a string: exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R4 resources is a string: explicit quarantined report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 resources is a string: no side effects (no log records, no pid file, queue untouched)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 depletion axis missing: exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R4 depletion axis missing: explicit quarantined report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 depletion axis missing: no side effects (no log records, no pid file, queue untouched)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 availability axis missing: exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R4 availability axis missing: explicit quarantined report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 availability axis missing: no side effects (no log records, no pid file, queue untouched)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 hb_sequence is a string: exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R4 hb_sequence is a string: explicit quarantined report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 hb_sequence is a string: no side effects (no log records, no pid file, queue untouched)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 required field missing (observed_at): exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R4 required field missing (observed_at): explicit quarantined report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 required field missing (observed_at): no side effects (no log records, no pid file, queue untouched)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R4 control: a valid queued payload starts normally and is appended exactly once",
+      "pass": true,
+      "detail": "count=1"
+    },
+    {
+      "check": "R5 setup: a monitor-written payload was captured",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R5 tampered observed_at, id left standing: exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R5 tampered observed_at: quarantined report attributes the refusal to the observation_id content mismatch",
+      "pass": true,
+      "detail": "error=pending queue item 0: observation_id does not match the payload content hash (content altered, or id not computed from this content)"
+    },
+    {
+      "check": "R5 tampered observed_at: no side effects (no log records, no pid file, queue untouched)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "R5 tampered hb_sequence, id left standing: exit code 3",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "check": "R5 tampered hb_sequence: quarantined report attributes the refusal to the observation_id content mismatch",
+      "pass": true,
+      "detail": "error=pending queue item 0: observation_id does not match the payload content hash (content altered, or id not computed from this content)"
+    },
+    {
+      "check": "R5 tampered hb_sequence: the existing log is byte-identical, no pid file, queue untouched",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

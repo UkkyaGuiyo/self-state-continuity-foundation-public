@@ -1,0 +1,4 @@
+Synthetic evidence fixture for the Phase A record foundation tests.
+This file is not real data. Its bytes are hashed by the evidence
+resolution test to verify that a registered reference resolves only
+when the target exists and matches the recorded SHA-256.

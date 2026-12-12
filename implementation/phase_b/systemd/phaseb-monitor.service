@@ -1,0 +1,20 @@
+[Unit]
+Description=Phase B external monitor (resource observation, addendum v10 section 3.6)
+After=network.target heartbeat-h1.service
+
+[Service]
+Type=simple
+User=root
+Group=root
+UMask=0007
+ExecStart=/usr/bin/python3 ~/vestard-ops/primitive-circuit-monitor/monitor.py
+WorkingDirectory=~/vestard-ops/primitive-circuit-monitor
+Environment=PHASEB_RUNTIME=~/vestard-ops/primitive-circuit-monitor/runtime
+Environment=PHASEB_PULSE_PATH=~/vestard-ops/heartbeat-h1/pulse.json
+Restart=always
+RestartSec=5
+TimeoutStopSec=15
+KillMode=control-group
+
+[Install]
+WantedBy=multi-user.target

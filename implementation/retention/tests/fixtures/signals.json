@@ -1,0 +1,16 @@
+[
+  {
+    "acceptance": "ACCEPTED",
+    "kind": "DISPLEASURE",
+    "record_hash": "5ccada62ed0aeffa10e1393b11987ea1e46dbd697aa738c807bd01b8502324e4",
+    "record_seq": 8,
+    "segment_id": "2026-09"
+  },
+  {
+    "acceptance": "REJECTED",
+    "kind": "PLEASURE",
+    "record_hash": "74412dd7128f56b539d480b1366bf1b9444390b421f84acd269685dfe44773cc",
+    "record_seq": 4,
+    "segment_id": "2026-10"
+  }
+]

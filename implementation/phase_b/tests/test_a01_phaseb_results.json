@@ -1,0 +1,53 @@
+{
+  "suite": "test_a01_phaseb",
+  "total": 8,
+  "passed": 8,
+  "all_pass": true,
+  "permission_configuration": {
+    "checker_user": "nobody (uid 65534, gid 65534)",
+    "denied_target": "symlink in runtime/ into a root-owned 0700 directory",
+    "suite_user": "uid 0"
+  },
+  "cases": [
+    {
+      "case": "CONTROL-RUN fresh log -> RUNNING, exit 0",
+      "pass": true,
+      "detail": "rc=0"
+    },
+    {
+      "case": "CONTROL-OPEN stale log + systemd inactive -> GAP_OPENED",
+      "pass": true,
+      "detail": "rc=0 gaps=1"
+    },
+    {
+      "case": "CONTROL-CLOSE open gap + resumed record -> GAP_CLOSED",
+      "pass": true,
+      "detail": "rc=0 closed=1"
+    },
+    {
+      "case": "T-B1 tampered monitor log -> exit 3, quarantined, no appends",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "case": "T-B2 tampered gap log -> exit 3, quarantined, logs unchanged",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "case": "T-B3 malformed line -> exit 3, quarantined, no traceback",
+      "pass": true,
+      "detail": "rc=3"
+    },
+    {
+      "case": "T-B4 monitor_log permission denied -> exit 3, quarantined, no traceback, no appends",
+      "pass": true,
+      "detail": "rc=3 stderr=''"
+    },
+    {
+      "case": "T-B5 gap_log permission denied -> exit 3, quarantined, no traceback, no appends",
+      "pass": true,
+      "detail": "rc=3 stderr=''"
+    }
+  ]
+}

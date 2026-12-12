@@ -1,0 +1,154 @@
+{
+  "suite": "run_scenario",
+  "total": 29,
+  "passed": 29,
+  "all_pass": true,
+  "wall_seconds": 436.1,
+  "checks": [
+    {
+      "check": "S1 three records landed",
+      "pass": true,
+      "detail": "records=3"
+    },
+    {
+      "check": "S1 record spacing is the 60s contract",
+      "pass": true,
+      "detail": "gaps=[60.00099992752075, 60.0]"
+    },
+    {
+      "check": "S1 record schema and versions present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "S1 record carries a stable observation_id",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "S1 pulse_source AVAILABLE / NOT_DEPLETED_CONFIRMED after successful reads",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "S1 ai_quota stays UNKNOWN/UNKNOWN (no contract)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "S1 context_capacity stays UNKNOWN/UNKNOWN",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "S1 evaluator_state NOT_IMPLEMENTED (no evaluator exists in Phase B; distinct from NOT_RUN / UNKNOWN per addendum 5.1)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "S1 hb_sequence present and non-decreasing",
+      "pass": true,
+      "detail": "hb=[14992, 14993, 14994]"
+    },
+    {
+      "check": "S1 monitor log hash chain verifies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "S1 checker RUNNING / NONE",
+      "pass": true,
+      "detail": "{\"checker_version\": \"phaseb-checker/1.2\", \"checked_at\": \"2026-12-06T11:01:49.121Z\", \"monitor_status\": \"RUNNING\", \"integrity_ok\": true, \"quarantined\": false, \"integrity_error\": null, \"monitor_chain_ok\""
+    },
+    {
+      "check": "S2 checker records GAP_CANDIDATE while systemd is active",
+      "pass": true,
+      "detail": "{\"checker_version\": \"phaseb-checker/1.2\", \"checked_at\": \"2026-12-06T11:03:14.277Z\", \"monitor_status\": \"STALE_UNCONFIRMED\", \"integrity_ok\": true, \"quarantined\": false, \"integrity_error\": null, \"monitor"
+    },
+    {
+      "check": "S2 candidate is not a stop determination",
+      "pass": true,
+      "detail": "STALE_UNCONFIRMED"
+    },
+    {
+      "check": "S3 queued records landed after release",
+      "pass": true,
+      "detail": "records=6"
+    },
+    {
+      "check": "S3 two records are identifiable as late arrivals",
+      "pass": true,
+      "detail": "late seqs=[4, 5]"
+    },
+    {
+      "check": "S3 candidate resolved by appended event",
+      "pass": true,
+      "detail": "{\"checker_version\": \"phaseb-checker/1.2\", \"checked_at\": \"2026-12-06T11:04:47.432Z\", \"monitor_status\": \"RUNNING\", \"integrity_ok\": true, \"quarantined\": false, \"integrity_error\": null, \"monitor_chain_ok\""
+    },
+    {
+      "check": "S3 resolution lists both late arrivals, none missing",
+      "pass": true,
+      "detail": "{\"event\": \"GAP_CANDIDATE_RESOLVED\", \"gap_id\": \"cand-1\", \"hash\": \"cfcc10765ee81dd33ed3890834917fc977c9d1fdc74d730da6465726a7caebfb\", \"late_arrivals\": [4, 5], \"prev_hash\": \"0979141f82a474e488c578f791796e8751a022c31a426bc121601da20864e0dd\", \"resolved_at"
+    },
+    {
+      "check": "S3 candidate gap_start equals expected_next_at",
+      "pass": true,
+      "detail": "2026-12-06T11:02:47.164Z"
+    },
+    {
+      "check": "S4 checker confirms stop via systemd state",
+      "pass": true,
+      "detail": "{\"checker_version\": \"phaseb-checker/1.2\", \"checked_at\": \"2026-12-06T11:06:02.578Z\", \"monitor_status\": \"STOPPED_CONFIRMED\", \"integrity_ok\": true, \"quarantined\": false, \"integrity_error\": null, \"monitor"
+    },
+    {
+      "check": "S4 gap_start equals expected_next_at",
+      "pass": true,
+      "detail": "2026-12-06T11:05:47.164Z"
+    },
+    {
+      "check": "S4 gap timestamps are separated (F-07-3)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "S5 monitor resumed recording",
+      "pass": true,
+      "detail": "records=7"
+    },
+    {
+      "check": "S5 gap closed on resumption",
+      "pass": true,
+      "detail": "{\"checker_version\": \"phaseb-checker/1.2\", \"checked_at\": \"2026-12-06T11:06:04.751Z\", \"monitor_status\": \"RUNNING\", \"integrity_ok\": true, \"quarantined\": false, \"integrity_error\": null, \"monitor_chain_ok\""
+    },
+    {
+      "check": "S5 killed window's slot remains still_missing, no late arrivals",
+      "pass": true,
+      "detail": "{\"candidate_gap_id\": null, \"closed_at\": \"2026-12-06T11:06:04.751Z\", \"detected_at\": \"2026-12-06T11:06:02.578Z\", \"event\": \"GAP_CLOSED\", \"expected_next_at\": \"2026-12-06T11:05:47.164Z\", \"gap_end\": \"2026-12-06T11:06:02.794Z\", \"gap_end_epoch\": 1796555162.7"
+    },
+    {
+      "check": "S5 gap_end is the first record after the gap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "S5 gap log hash chain verifies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "S6 checker RUNNING again",
+      "pass": true,
+      "detail": "{\"checker_version\": \"phaseb-checker/1.2\", \"checked_at\": \"2026-12-06T11:07:02.942Z\", \"monitor_status\": \"RUNNING\", \"integrity_ok\": true, \"quarantined\": false, \"integrity_error\": null, \"monitor_chain_ok\""
+    },
+    {
+      "check": "final monitor log hash chain verifies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "hb_sequence in last record is current (within 2 ticks)",
+      "pass": true,
+      "detail": "last_hb=14999 pulse=14999"
+    }
+  ]
+}

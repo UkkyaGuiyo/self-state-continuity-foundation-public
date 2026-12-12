@@ -1,0 +1,11 @@
+[
+  {
+    "basis": {
+      "derivation_id": "D-002",
+      "type": "INTEREST_DERIVATION"
+    },
+    "record_hash": "17d8310d3172cec212dd0e8641f9f8e555092923ff9bf80e5226ba02f44e9367",
+    "record_seq": 3,
+    "segment_id": "2026-10"
+  }
+]

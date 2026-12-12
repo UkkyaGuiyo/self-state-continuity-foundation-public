@@ -1,0 +1,158 @@
+{
+  "suite": "test_signals",
+  "total": 16,
+  "passed": 16,
+  "all_pass": true,
+  "cases": [
+    {
+      "case": "initial state is UNKNOWN/UNKNOWN",
+      "pass": true,
+      "got": {
+        "availability": "UNKNOWN",
+        "depletion": "UNKNOWN"
+      },
+      "want": {
+        "availability": "UNKNOWN",
+        "depletion": "UNKNOWN"
+      }
+    },
+    {
+      "case": "explicit depletion -> UNAVAILABLE / DEPLETION_CONFIRMED",
+      "pass": true,
+      "got": {
+        "availability": "UNAVAILABLE",
+        "depletion": "DEPLETION_CONFIRMED"
+      },
+      "want": {
+        "availability": "UNAVAILABLE",
+        "depletion": "DEPLETION_CONFIRMED"
+      }
+    },
+    {
+      "case": "temporary unavailable -> UNAVAILABLE / depletion unchanged (UNKNOWN)",
+      "pass": true,
+      "got": {
+        "availability": "UNAVAILABLE",
+        "depletion": "UNKNOWN"
+      },
+      "want": {
+        "availability": "UNAVAILABLE",
+        "depletion": "UNKNOWN"
+      }
+    },
+    {
+      "case": "temporary unavailable does not clear a confirmed depletion",
+      "pass": true,
+      "got": {
+        "availability": "UNAVAILABLE",
+        "depletion": "DEPLETION_CONFIRMED"
+      },
+      "want": {
+        "availability": "UNAVAILABLE",
+        "depletion": "DEPLETION_CONFIRMED"
+      }
+    },
+    {
+      "case": "unknown-cause failure changes neither axis",
+      "pass": true,
+      "got": {
+        "availability": "AVAILABLE",
+        "depletion": "NOT_DEPLETED_CONFIRMED"
+      },
+      "want": {
+        "availability": "AVAILABLE",
+        "depletion": "NOT_DEPLETED_CONFIRMED"
+      }
+    },
+    {
+      "case": "recovery -> AVAILABLE / NOT_DEPLETED_CONFIRMED",
+      "pass": true,
+      "got": {
+        "availability": "AVAILABLE",
+        "depletion": "NOT_DEPLETED_CONFIRMED"
+      },
+      "want": {
+        "availability": "AVAILABLE",
+        "depletion": "NOT_DEPLETED_CONFIRMED"
+      }
+    },
+    {
+      "case": "repeated temporary unavailable never confirms depletion",
+      "pass": true,
+      "got": {
+        "availability": "UNAVAILABLE",
+        "depletion": "UNKNOWN"
+      },
+      "want": {
+        "availability": "UNAVAILABLE",
+        "depletion": "UNKNOWN"
+      }
+    },
+    {
+      "case": "unknown-cause failure from initial keeps UNKNOWN/UNKNOWN",
+      "pass": true,
+      "got": {
+        "availability": "UNKNOWN",
+        "depletion": "UNKNOWN"
+      },
+      "want": {
+        "availability": "UNKNOWN",
+        "depletion": "UNKNOWN"
+      }
+    },
+    {
+      "case": "apply_signal does not mutate its input",
+      "pass": true,
+      "got": {
+        "availability": "UNKNOWN",
+        "depletion": "UNKNOWN"
+      },
+      "want": {
+        "availability": "UNKNOWN",
+        "depletion": "UNKNOWN"
+      }
+    },
+    {
+      "case": "classify explicit_depletion",
+      "pass": true,
+      "got": "EXPLICIT_DEPLETION_SIGNAL",
+      "want": "EXPLICIT_DEPLETION_SIGNAL"
+    },
+    {
+      "case": "classify explicit_error",
+      "pass": true,
+      "got": "TEMPORARY_UNAVAILABLE",
+      "want": "TEMPORARY_UNAVAILABLE"
+    },
+    {
+      "case": "classify explicit_available",
+      "pass": true,
+      "got": "RECOVERY_SIGNAL",
+      "want": "RECOVERY_SIGNAL"
+    },
+    {
+      "case": "classify unexplained_failure",
+      "pass": true,
+      "got": "UNKNOWN_CAUSE_FAILURE",
+      "want": "UNKNOWN_CAUSE_FAILURE"
+    },
+    {
+      "case": "classify fact -> no signal",
+      "pass": true,
+      "got": null,
+      "want": null
+    },
+    {
+      "case": "apply_signal rejects an unknown class",
+      "pass": true,
+      "got": "ValueError",
+      "want": "ValueError"
+    },
+    {
+      "case": "classify_observation rejects an unknown kind",
+      "pass": true,
+      "got": "ValueError",
+      "want": "ValueError"
+    }
+  ]
+}

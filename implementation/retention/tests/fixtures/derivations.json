@@ -1,0 +1,46 @@
+[
+  {
+    "derivation_id": "D-001",
+    "evidence_record_refs": [
+      {
+        "record_hash": "6bfb7e8a75081f4312790f0d071f352b33c76ce94350098eb0f17f82a5c66fa9",
+        "segment_id": "2026-09",
+        "seq": 5
+      }
+    ],
+    "grounding_record_refs": [
+      {
+        "record_hash": "6bfb7e8a75081f4312790f0d071f352b33c76ce94350098eb0f17f82a5c66fa9",
+        "segment_id": "2026-09",
+        "seq": 5
+      }
+    ],
+    "input_identifiers": [
+      "input-x"
+    ],
+    "outcome": "INTEREST_ESTABLISHED",
+    "rule_approved": true,
+    "rule_id": "R-INTEREST",
+    "rule_version": "1.0",
+    "status": "CONFIRMED"
+  },
+  {
+    "derivation_id": "D-002",
+    "evidence_record_refs": [
+      {
+        "record_hash": "17d8310d3172cec212dd0e8641f9f8e555092923ff9bf80e5226ba02f44e9367",
+        "segment_id": "2026-10",
+        "seq": 3
+      }
+    ],
+    "grounding_record_refs": [],
+    "input_identifiers": [
+      "input-y"
+    ],
+    "outcome": "INTEREST_ESTABLISHED",
+    "rule_approved": true,
+    "rule_id": "R-INTEREST",
+    "rule_version": "1.0",
+    "status": "CONFIRMED"
+  }
+]

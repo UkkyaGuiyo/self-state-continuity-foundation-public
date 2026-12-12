@@ -1,0 +1,13 @@
+[Unit]
+Description=Phase B liveness checker (one run; driven by phaseb-checker.timer)
+After=network.target
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+UMask=0007
+ExecStart=/usr/bin/python3 ~/vestard-ops/primitive-circuit-monitor/checker.py
+WorkingDirectory=~/vestard-ops/primitive-circuit-monitor
+Environment=PHASEB_RUNTIME=~/vestard-ops/primitive-circuit-monitor/runtime
+TimeoutStartSec=60

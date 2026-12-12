@@ -1,0 +1,93 @@
+{
+  "suite": "test_unit_permissions",
+  "total": 15,
+  "passed": 15,
+  "all_pass": true,
+  "service_user": "root (uid 0) / root (gid 0)",
+  "file_mode": "0660, set explicitly by the programs (FILE_MODE); UMask=0007 stated in the units",
+  "umask": "0022, set explicitly at suite start and inherited by every child process (C-4)",
+  "u9c_report_channels": {
+    "stdout_report_obtained": true,
+    "monitor_error_json_persisted": false,
+    "note": "the two channels are recorded separately (C-3); in this layout the runtime directory is not writable by nobody, so the nobody run's report is carried by stdout only"
+  },
+  "code_destination": "~/vestard-ops/primitive-circuit-monitor",
+  "runtime": "~/vestard-ops/primitive-circuit-monitor/runtime",
+  "checks": [
+    {
+      "check": "U1 monitor unit states the service user/group (root/root)",
+      "pass": true,
+      "detail": "User=root Group=root"
+    },
+    {
+      "check": "U2 checker unit states the service user/group (root/root)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "U3 monitor unit points at the decided code destination",
+      "pass": true,
+      "detail": "/usr/bin/python3 ~/vestard-ops/primitive-circuit-monitor/monitor.py"
+    },
+    {
+      "check": "U4 checker unit points at the decided code destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "U5 monitor unit states PHASEB_RUNTIME and PHASEB_PULSE_PATH explicitly",
+      "pass": true,
+      "detail": "{\"PHASEB_RUNTIME\": \"~/vestard-ops/primitive-circuit-monitor/runtime\", \"PHASEB_PULSE_PATH\": \"~/vestard-ops/heartbeat-h1/pulse.json\"}"
+    },
+    {
+      "check": "U6 checker unit states PHASEB_RUNTIME explicitly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "U10 both units state UMask=0007 explicitly",
+      "pass": true,
+      "detail": "monitor UMask=0007 checker UMask=0007"
+    },
+    {
+      "check": "U7 as the service user, the monitor reads the pulse and appends records in the production layout",
+      "pass": true,
+      "detail": "records=2"
+    },
+    {
+      "check": "U8 as the service user, the checker runs to completion (exit 0, RUNNING)",
+      "pass": true,
+      "detail": "rc=0"
+    },
+    {
+      "check": "U9a the generated queue and log files carry the stated mode and ownership (0660, root/root)",
+      "pass": true,
+      "detail": "pending mode=0o660 uid=0 gid=0 log mode=0o660"
+    },
+    {
+      "check": "U9b as nobody, reading the queue file itself is refused",
+      "pass": true,
+      "detail": "rc=1"
+    },
+    {
+      "check": "U9c as nobody, the unreadable queue makes the monitor refuse to start Fail Closed (exit 3, quarantined report obtained on standard output)",
+      "pass": true,
+      "detail": "rc=3 stdout_report=True"
+    },
+    {
+      "check": "U9e the nobody run's report persistence is recorded distinctly from the stdout channel: monitor_error.json was not persisted (the runtime directory is not writable by nobody), while the stdout report above was obtained",
+      "pass": true,
+      "detail": "error_file_persisted=False stdout_report=True"
+    },
+    {
+      "check": "U9d the nobody run leaves the queue file and the record log byte-identical",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "U11 under umask 0022, an atomic write's temporary file is mode 0600 while its content is written, the finished file carries the stated 0660, and no temporary file is left behind",
+      "pass": true,
+      "detail": "during_write_mode=0o600 final_mode=0o660"
+    }
+  ]
+}

@@ -1,0 +1,1902 @@
+{
+  "total": 379,
+  "passed": 379,
+  "failed": [],
+  "cases": [
+    {
+      "case": "G1 chain append/verify",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G1 tampered record detected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G1 checkpoint mismatch detected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G1 missing checkpoint fails closed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G1 class C format table",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "case": "G1 version acceptance forms",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "case": "G1 REJECTED signal does not create EVENT",
+      "pass": true,
+      "detail": "{'classes': ['FOLD'], 'key': {'payload.subject_ref': 'subject-1', 'payload.outcome_status': 'OBSERVED', 'payload.c31_refs.record_modality': 'OBSERVATION'}, 'key_failure': None, 'reasons': []}"
+    },
+    {
+      "case": "G1 ACCEPTED signal creates EVENT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G1 REJECTED signal cannot protect",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G1 emotion basis cannot protect",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 creation order request->creating->created",
+      "pass": true,
+      "detail": "['REGISTRATION_REQUEST', 'SEGMENT_CREATING', 'SEGMENT_CREATED', 'REGISTRATION_REQUEST']"
+    },
+    {
+      "case": "G2 creating B closed A",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 segment A records roundtrip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 invalid record refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 invalid record for new month refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 rejected record created no segment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 retroactive append refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 A reached stage 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 A summary hash matches seal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 A counts by kind",
+      "pass": true,
+      "detail": "{'ACTION': 2, 'EPISODE_HEADER': 1, 'EVIDENCE_REF': 1, 'EVIDENCE_VERIFICATION': 1, 'OBSERVATION': 1, 'PREDICTION': 1, 'RESOURCE_OBSERVATION': 2}"
+    },
+    {
+      "case": "G2 A counts by class",
+      "pass": true,
+      "detail": "{'EVENT': 8, 'FOLD': 1, 'PINNED': 1, 'UNKNOWN': 0}"
+    },
+    {
+      "case": "G2 A state transitions",
+      "pass": true,
+      "detail": "[{'at_utc': '2026-09-02T01:02:00Z', 'evidence_ref_id': 'ev-1', 'from_status': 'REGISTERED', 'seq': 3, 'to_status': 'VERIFIED'}]"
+    },
+    {
+      "case": "G2 A depletion interval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 A gap none / stopped present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 A valence counts",
+      "pass": true,
+      "detail": "{'ACCEPTED': {'DISPLEASURE': 1}}"
+    },
+    {
+      "case": "G2 A pinned record",
+      "pass": true,
+      "detail": "[{'derivation_ids': ['D-001'], 'input_identifiers': ['input-x'], 'record_hash': '6bfb7e8a75081f4312790f0d071f352b33c76ce94350098eb0f17f82a5c66fa9', 'rule_versions': ['1.0'], 'seq': 5}]"
+    },
+    {
+      "case": "G2 A summary carries no prohibited marker",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 A stage1 read restores records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 A raw segment file replaced",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 summary generation reproducible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 B counts by class",
+      "pass": true,
+      "detail": "{'EVENT': 2, 'FOLD': 3, 'PINNED': 0, 'UNKNOWN': 1}"
+    },
+    {
+      "case": "G2 B protected FOLD kept at event granularity",
+      "pass": true,
+      "detail": "[{'backpropagation_protected': True, 'classification_key': {'payload.actor': 'retention-clerk', 'payload.decision_subject': 'NORMAL_POLICY', 'payload.human_instruction_present': False, 'payload.obligation': 'DUTY'}, 'event_reasons': [], 'record_hash': '17d8310d3172cec212dd0e8641f9f8e555092923ff9bf80e5226ba02f44e9367', 'record_kind': 'ACTION', 'recorded_at_utc': '2026-10-02T01:02:00Z', 'retention_classes': ['FOLD'], 'seq': 3}]"
+    },
+    {
+      "case": "G2 B protection recorded",
+      "pass": true,
+      "detail": "[{'basis': {'derivation_id': 'D-002', 'rule_version': '1.0', 'type': 'INTEREST_DERIVATION'}, 'record_hash': '17d8310d3172cec212dd0e8641f9f8e555092923ff9bf80e5226ba02f44e9367', 'seq': 3}]"
+    },
+    {
+      "case": "G2 B summary carries no prohibited marker",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 B gap interval kept (start/end only)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 seal chain: B anchor points at A anchor",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2 binding consistent summary<->seal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2b gap months closed on basis (a)",
+      "pass": true,
+      "detail": "{'2026-10': {'basis_event_ref': 'RR-000004', 'closed_at_utc': '2026-12-02T02:00:00Z', 'month': '2026-10', 'prev_hash': '4322b1f81d125ea20b39dc53f62b423f73bc1252ebba9ac10616de2d301e3fea', 'record_hash': '0f7f6c5eeb4367a2e9cf3b2270f989deb8145552c5a468f968dc6cb2ba1b84be', 'record_kind': 'REGISTRATION_CLOSE', 'seq': 5}, '2026-11': {'basis_event_ref': 'RR-000004', 'closed_at_utc': '2026-12-02T02:00:00Z', 'month': '2026-11', 'prev_hash': '0f7f6c5eeb4367a2e9cf3b2270f989deb8145552c5a468f968dc6cb2ba1b84be', 'record_hash': '168d41fd4f5ce713b2c12f0a97b2347454779a528d6de2a765fce83823e7a0a3', 'record_kind': 'REGISTRATION_CLOSE', 'seq': 6}}"
+    },
+    {
+      "case": "G2b basis record persisted before closes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2b empty months determinable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2b month with segment not empty-determinable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2b month without close not determinable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2b retroactive registration refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G2b close with nonexistent basis is not determinable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 unset T never eligible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 standard policy carries decided values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 T01=3 months not yet elapsed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 T01 elapsed -> stage 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 no pre-approval reference refuses 0->1 (R-24)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 direct 0->2 jump refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 direct 1->3 jump refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 stage 2 reached",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 stage 2 read is summary only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 raw records unavailable at stage 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 double 1->2 refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 stage 3 reached",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 stage 3 read is tombstone only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 summary file deleted at stage 3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 in-period seal chain",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 feasibility at stage 3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 cross-segment G3 is an implementation constraint",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 G1/G2 feasible at stage 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 1->2 without approval refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 approval before eligibility is invalid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 previous anchor missing stops seal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G3 tampered summary blocks 1->2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 0->1 crash after seal simulates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 after-seal crash still means stage 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 stage-1 leftovers cleaned after verification",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 judge: deletion not started",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 recover path (a) aborts the attempt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 fresh attempt succeeds after abort",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 judge: deletion done, seal missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 recover path (b) completes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 judge: seal persisted, confirmation outstanding",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 recover appends only the confirmation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 judge 2->3: deletion done, seal missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 recovered tombstone: deleted_at NONE + absence verified",
+      "pass": true,
+      "detail": "{'absence_verified_at': '2026-11-04T00:00:00Z', 'approval_ref': 'APPROVAL-2026-09-2', 'coverage_end': {'tz': '2026-10-01T00:00:00+09:00', 'utc': '2026-09-30T15:00:00Z'}, 'coverage_start': {'tz': '2026-09-01T00:00:00+09:00', 'utc': '2026-08-31T15:00:00Z'}, 'deleted_at': 'NONE', 'first_record_at': {'tz': '2026-09-02T10:00:00+09:00', 'utc': '2026-09-02T01:00:00Z'}, 'last_record_at': {'tz': '2026-09-02T10:08:00+09:00', 'utc': '2026-09-02T01:08:00Z'}, 'original_tail_hash': '04b7dd02002d18d8fe60d44656f0e3e9c31e6bb3a4be2a4a554b5cee05fc2dbf', 'period_id': '2026-09', 'policy_version': 'RETENTION-POLICY/TEST-FAST', 'prepared_at_utc': '2026-11-03T01:00:00Z', 'prepared_tombstone_hash': 'd9dc2b98bcac2ca416bbfc5c4722d01287e7b7c84be5aef89a24ea6534dfe74f', 'prev_hash': '8257804f569921326c10ad3486682d530c3d8d3b05de4cb68b7c455ccf37ecdd', 'previous_anchor_ref': 'NONE', 'record_hash': 'c7a1030e3007895319d2f9c2b7df3aff500d2a460d9147d126ea68c496fb449d', 'record_kind': 'TOMBSTONE', 'record_schema': 'PHASE-A-RETENTION-TOMBSTONE/0.1', 'segment_kind': 'MONTHLY', 'seq': 11, 'summary_binding_id': 'SB-TR-000001', 'summary_sha256': '64f9cca6340e5ae520dbf0051990e40105bc1d5e1e700b62c05b8bab6680aa50', 'tombstone_state': 'CONFIRMED', 'transition_id': 'TR-000008'}"
+    },
+    {
+      "case": "G4 judge 2->3: prepared without start is inconsistent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G4 inconsistent 2->3 attempt quarantined",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 path 1 detected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 path 1 recovered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 recover is idempotent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 crash after stage-4 INTENT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 one unfinished event in the window",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 condition (b) blocks a foreign event",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 resume after INTENT completes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 crash after checkpoint write",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 resume detects target state and closes INTENT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 path 4 detected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 crash after stage-3 INTENT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 path 4 recovered with fragment preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 checkpoint into fragment is Fail Closed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 path 2 detected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 path 2 recovered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 anchor mismatch is Fail Closed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 path 3 without approval refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 path 3 fingerprint includes the approval reference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 path 3 recovered with limitation recorded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 recurrence under the same approval ref gets a new recovery_id referencing the prior",
+      "pass": true,
+      "detail": "{'approval_ref': 'HUMAN-DECISION-1', 'basis': {'approval_ref': 'HUMAN-DECISION-1', 'type': 'HUMAN_APPROVAL'}, 'detection_fingerprint': '5208f3a9f7d6068528a9bb4a339230bbffe6dd22bf944fb62e00fbf83f068b55', 'detection_state': {'record_count': 2, 'tip_hash': 'a51b50b3d650ba343752d98f2aac1c5aa385aa4e6bcb13a65c1a8a255b11f595'}, 'first_unreflected': 'NONE', 'path': 3, 'prev_hash': '9eae995b6cae624ac5226805961048e4ff56093e6c2aee23e24d13793067729c', 'prior_recovery_id': 'REC-000001', 'reason': 'CHECKPOINT_MISSING_NO_ANCHOR', 'record_hash': '7a1ba60827cd7762a5447500fbdb45d4fd4234a377c2706f678386a6a41936aa', 'record_kind': 'RECOVERY_STARTED', 'recovery_id': 'REC-000006', 'seq': 6, 'started_at_utc': '2026-12-01T00:00:00Z', 'target_log': 'log.jsonl'}"
+    },
+    {
+      "case": "G5 different approval ref is a different event",
+      "pass": true,
+      "detail": "{'approval_ref': 'HUMAN-DECISION-2', 'basis': {'approval_ref': 'HUMAN-DECISION-2', 'type': 'HUMAN_APPROVAL'}, 'detection_fingerprint': '16804c3a0ffbd92ceb9a10d1dce0eb5a52f9d6fb11f25b6f7cf2ac1c8384d095', 'detection_state': {'record_count': 2, 'tip_hash': 'a51b50b3d650ba343752d98f2aac1c5aa385aa4e6bcb13a65c1a8a255b11f595'}, 'first_unreflected': 'NONE', 'path': 3, 'prev_hash': '08213e620726a7b2e3e6d7c9718a03963073fa00e73164f5198ef3aebc7a37e2', 'prior_recovery_id': 'NONE', 'reason': 'CHECKPOINT_MISSING_NO_ANCHOR', 'record_hash': '643eed766ecf4d25fa7aaf73d6c168c936a48f662b71316154b2a32e88e881ce', 'record_kind': 'RECOVERY_STARTED', 'recovery_id': 'REC-000011', 'seq': 11, 'started_at_utc': '2026-12-01T00:00:00Z', 'target_log': 'log.jsonl'}"
+    },
+    {
+      "case": "G5 path 3 crash after start (same ref)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 unfinished path 3 event resumes under the same approval ref",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 path 3 crash after start (foreign ref)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 different approval ref cannot reuse an unfinished event",
+      "pass": true,
+      "detail": "[{'approval_ref': 'HUMAN-DECISION-1', 'basis': {'approval_ref': 'HUMAN-DECISION-1', 'type': 'HUMAN_APPROVAL'}, 'detection_fingerprint': '5208f3a9f7d6068528a9bb4a339230bbffe6dd22bf944fb62e00fbf83f068b55', 'detection_state': {'record_count': 2, 'tip_hash': 'a51b50b3d650ba343752d98f2aac1c5aa385aa4e6bcb13a65c1a8a255b11f595'}, 'first_unreflected': 'NONE', 'path': 3, 'prev_hash': '0000000000000000000000000000000000000000000000000000000000000000', 'prior_recovery_id': 'NONE', 'reason': 'CHECKPOINT_MISSING_NO_ANCHOR', 'record_hash': 'a97cee4eeb03a46d37156c901abdc2a6534a0ae851c4ede1d3a9a8ca36e72766', 'record_kind': 'RECOVERY_STARTED', 'recovery_id': 'REC-000001', 'seq': 1, 'started_at_utc': '2026-12-01T00:00:00Z', 'target_log': 'log.jsonl'}]"
+    },
+    {
+      "case": "G5 staged unfinished event",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 tampered prefix quarantines the recovery",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 quarantine started no new recovery event",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 crash after stage 5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G5 entity-complete event is closed without a duplicate record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G6 CREATING leftover is pending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G6 incomplete request is pending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G6 append into CREATING segment refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G6 after discard the month can be created afresh",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G6 resumed request created its segment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G6 unregistered file quarantined at verify",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G6 unregistered file quarantined at open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G6 CREATING with valid file completes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G7 late legacy adoption refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G7 appends route to the legacy segment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G7 non-boundary handoff refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G7 after handoff appends route to monthly segments",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G7 legacy anchor chains into the first monthly seal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G7 total order is legacy first",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G7 ledger auto-recovered at open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G8 tick processes exactly one period",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G8 next tick processes the next period",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G8 delayed period is skipped by the tick",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': 'NO_APPROVAL'}, {'segment_id': '2026-10', 'reason': 'DELAYED_BY_PROTECTION'}]}"
+    },
+    {
+      "case": "G8 direct transition also refuses while delayed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G8 basis (b) closes recorded on the transition id",
+      "pass": true,
+      "detail": "['2026-09', '2026-10']"
+    },
+    {
+      "case": "G9 add_months clamps to the target month's last day",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "case": "G9 T01 just before eligibility refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 T01 at the eligibility instant succeeds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 T01 just after eligibility succeeds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 T12 just before eligibility refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 T12 at the eligibility instant succeeds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 T12 just after eligibility succeeds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 T23 just before eligibility refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 T23 at the eligibility instant succeeds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 T23 just after eligibility succeeds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 0->1 seal carries the determination-point time",
+      "pass": true,
+      "detail": "2026-11-01T01:00:00Z"
+    },
+    {
+      "case": "G9 1->2 seal and confirmation carry the completion time",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 2->3 deleted_at is the post-confirmation time",
+      "pass": true,
+      "detail": "{'absence_verified_at': 'NONE', 'approval_ref': 'APPROVAL-2026-09-2', 'coverage_end': {'tz': '2026-10-01T00:00:00+09:00', 'utc': '2026-09-30T15:00:00Z'}, 'coverage_start': {'tz': '2026-09-01T00:00:00+09:00', 'utc': '2026-08-31T15:00:00Z'}, 'deleted_at': '2026-11-03T03:00:00Z', 'first_record_at': {'tz': '2026-09-02T10:00:00+09:00', 'utc': '2026-09-02T01:00:00Z'}, 'last_record_at': {'tz': '2026-09-02T10:08:00+09:00', 'utc': '2026-09-02T01:08:00Z'}, 'original_tail_hash': '04b7dd02002d18d8fe60d44656f0e3e9c31e6bb3a4be2a4a554b5cee05fc2dbf', 'period_id': '2026-09', 'policy_version': 'RETENTION-POLICY/TEST-FAST', 'prepared_at_utc': '2026-11-03T00:00:00Z', 'prepared_tombstone_hash': '213146cbdbfcdd3f5055e8874e2bedbd8ac70770428f657c7f4c3d67ca9e3de1', 'prev_hash': '96452ef48ddc885fd19c267e094fa79ca466509443be5ae4b0cb5b5cecedfaf5', 'previous_anchor_ref': 'NONE', 'record_hash': '464a6b9827c7099b5995ff197c16b8d1389027ec3d1b0b8e8c2b5a37c5053495', 'record_kind': 'TOMBSTONE', 'record_schema': 'PHASE-A-RETENTION-TOMBSTONE/0.1', 'segment_kind': 'MONTHLY', 'seq': 11, 'summary_binding_id': 'SB-TR-000001', 'summary_sha256': '64f9cca6340e5ae520dbf0051990e40105bc1d5e1e700b62c05b8bab6680aa50', 'tombstone_state': 'CONFIRMED', 'transition_id': 'TR-000008'}"
+    },
+    {
+      "case": "G9 stage 1 tampered bundle refused at read",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 stage 1 tampered summary refused at read",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 stage 2 tampered summary refused at read",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 legacy adoption refuses a traversal name",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 legacy adoption refuses an absolute name",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 legacy adoption refuses a non-legacy name",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 bundle traversal entry refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 bundle absolute entry refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 bundle duplicate entry refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 bundle size mismatch refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 policy records the concrete zlib versions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G9 stage 0->1 seal carries the compression versions",
+      "pass": true,
+      "detail": "{'level': 9, 'library': 'python-zlib (CPython standard library)', 'name': 'zlib', 'zlib_runtime_version': '1.3', 'zlib_version': '1.3'}"
+    },
+    {
+      "case": "G9 later seals keep the compression record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G10 default time source is the system clock, not the request instant",
+      "pass": true,
+      "detail": "2026-12-07T11:48:39Z"
+    },
+    {
+      "case": "G10 1->2 seal and confirmation carry separate readings",
+      "pass": true,
+      "detail": "2026-12-01T00:00:10Z / 2026-12-01T00:00:20Z"
+    },
+    {
+      "case": "G10 1->2 commit-time record follows the confirmation",
+      "pass": true,
+      "detail": "{'approval_ref': 'APPROVAL-2026-09-1', 'backpropagation_basis': [], 'deletion_targets': [], 'executed_at_utc': '2026-12-01T00:00:30Z', 'from_stage': 1, 'period_id': '2026-09', 'phase': '確定時刻', 'policy_version': 'RETENTION-POLICY/TEST-BND', 'prev_hash': 'b114f3639afaf22380fda9ea6f9d153e29b023b8c260bf8cbcc616c8b5fe36ef', 'program_version': 'RETENTION-IMPL/0.12', 'reason': None, 'record_hash': '5bbc365f60e2f5e0f8232c834fc204147cb9f1c445249f6d1b5e1bf0a5cc7e2c', 'record_kind': 'TRANSITION', 'record_schema': 'PHASE-A-RETENTION-TRANSITION/0.1', 'result': 'COMMITTED', 'seal_id': 'SEAL-TR-000004', 'segment_kind': 'MONTHLY', 'seq': 7, 'summary_binding_id': 'SB-TR-000001', 'target_record': {'phase': '確定', 'record_hash': 'b114f3639afaf22380fda9ea6f9d153e29b023b8c260bf8cbcc616c8b5fe36ef', 'record_kind': 'TRANSITION', 'seq': 6}, 'to_stage': 2, 'transition_id': 'TR-000004', 'verification': {}}"
+    },
+    {
+      "case": "G10 T23 runs from the commit-time record's instant",
+      "pass": true,
+      "detail": "2027-02-01 00:00:30+00:00"
+    },
+    {
+      "case": "G10 T23 just before the commit-time-based eligibility refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G10 T23 at the commit-time-based instant succeeds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G10 G1 at stage 2 is OK on the intact summary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G10 G1 at stage 2 refuses a tampered summary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G10 scratch segment symlink refused at restore",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G10 nothing was written through the scratch symlink",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "case": "G10 scratch root symlink refused at restore",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G10 segments symlink refused at append",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G10 nothing was written through the segments symlink",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "case": "G10 construction refuses a symlinked segments dir",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G10 recovery records carry the injected clock",
+      "pass": true,
+      "detail": "2026-12-01T00:00:00Z"
+    },
+    {
+      "case": "G11 0->1 commit-time record certifies the seal",
+      "pass": true,
+      "detail": "{'approval_ref': 'PREAPPROVAL-TEST', 'backpropagation_basis': [], 'deletion_targets': [], 'executed_at_utc': '2026-11-01T00:00:10Z', 'from_stage': 0, 'period_id': '2026-09', 'phase': '確定時刻', 'policy_version': 'RETENTION-POLICY/TEST-BND', 'prev_hash': 'f355376fa6f6358f95cb25e022ca9e3e74a57cc9f1c19e967f9c1b02ae46e860', 'program_version': 'RETENTION-IMPL/0.12', 'reason': None, 'record_hash': '7b6922454de8476275b5270286a7634ee5851ccf38ba013b742a631018543da0', 'record_kind': 'TRANSITION', 'record_schema': 'PHASE-A-RETENTION-TRANSITION/0.1', 'result': 'COMMITTED', 'seal_id': 'SEAL-TR-000001', 'segment_kind': 'MONTHLY', 'seq': 3, 'summary_binding_id': 'SB-TR-000001', 'target_record': {'phase': 'NONE', 'record_hash': 'f355376fa6f6358f95cb25e022ca9e3e74a57cc9f1c19e967f9c1b02ae46e860', 'record_kind': 'SEAL', 'seq': 2}, 'to_stage': 1, 'transition_id': 'TR-000001', 'verification': {}}"
+    },
+    {
+      "case": "G11 T12 runs from the 0->1 commit-time record",
+      "pass": true,
+      "detail": "2026-12-01 00:00:10+00:00"
+    },
+    {
+      "case": "G11 T12 just before the commit-time-based eligibility refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 T12 at the commit-time-based instant succeeds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 crash between seal and commit time simulates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 stage is 1 but the transition is not time-determined",
+      "pass": true,
+      "detail": "(None, 'STAGE1_COMMIT_TIME_MISSING')"
+    },
+    {
+      "case": "G11 1->2 refused while the commit time is missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 ensure_commit_time completes the record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 ensure_commit_time is idempotent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 crash between confirmation and commit time simulates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 judge sees the confirmed transition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 T23 not determined while the commit time is missing",
+      "pass": true,
+      "detail": "(None, 'STAGE2_COMMIT_TIME_MISSING')"
+    },
+    {
+      "case": "G11 recovery records the missing commit time",
+      "pass": true,
+      "detail": "{'judged': 'STAGE_2_CONFIRMED', 'action': 'COMMIT_TIME_RECORDED'}"
+    },
+    {
+      "case": "G11 2->3 commit-time record follows the confirmation",
+      "pass": true,
+      "detail": "2026-11-03T00:00:10Z / 2026-11-03T00:00:20Z"
+    },
+    {
+      "case": "G11 registry symlink swap refused on write",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 registry symlink swap refused on read",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 nothing written through the registry symlink",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "case": "G11 ledger symlink swap refused on write",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 nothing written through the ledger symlink",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "case": "G11 logbook symlink swap refused on read",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 evidence symlink swap refused at recovery",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G11 nothing written through the evidence symlink",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "case": "G12 a correct commit-time reference is accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-seq: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-seq: eligibility refuses the forged commit-time record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-seq: ensure_commit_time refuses instead of repairing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-seq: nothing appended over the invalid record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-hash: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-hash: eligibility refuses the forged commit-time record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-hash: ensure_commit_time refuses instead of repairing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-hash: nothing appended over the invalid record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-no-ref: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-no-ref: eligibility refuses the forged commit-time record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-no-ref: ensure_commit_time refuses instead of repairing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-no-ref: nothing appended over the invalid record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-kind: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-kind: eligibility refuses the forged commit-time record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-kind: ensure_commit_time refuses instead of repairing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 ct-bad-kind: nothing appended over the invalid record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 duplicate commit-time record refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 duplicate: ensure_commit_time refuses too",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 duplicate: nothing appended over it",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 checkpoint temp symlink refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 checkpoint temp target unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 log-init temp symlink refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 log-init temp target unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 evidence temp symlink refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 evidence temp target unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 bundle temp symlink refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 bundle temp target unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 durable_write_bytes refuses a temp symlink",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 direct temp target unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G12 a regular leftover temp file does not block writes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 wrong transition_id: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 correct target_record + wrong transition_id: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 correct target_record + wrong transition_id: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 wrong transition_id only: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 wrong transition_id only: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 wrong transition_id only: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': 'COMMIT_TIME_INVALID: commit-time record of transition TR-000001 of 2026-09 mismatches its determination record on transition_id'}]}"
+    },
+    {
+      "case": "G13 duplicate setup: the correct record alone is accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 duplicate across transition_id: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 duplicate across transition_id: ensure refuses too",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 duplicate across transition_id: nothing appended",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 recovery setup: crash after confirmation simulates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 wrong transition_id on 1->2: recovery refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G13 wrong transition_id on 1->2: recovery appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': \"COMMIT_TIME_INVALID: record claiming to certify the determination record of transition TR-000001 of 2026-09 is not a TRANSITION/確定時刻 record: record_kind='TRANSITION' phase='FORGED-PHASE'\"}]}"
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase setup: crash after confirmation simulates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase: recovery refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase: recovery appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': \"COMMIT_TIME_INVALID: record claiming to certify the determination record of transition TR-000004 of 2026-09 is not a TRANSITION/確定時刻 record: record_kind='TRANSITION' phase='FORGED-PHASE'\"}]}"
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase-bad-tid: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase-bad-tid: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase-bad-tid: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase-bad-tid: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase-bad-tid: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-phase-bad-tid: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': \"COMMIT_TIME_INVALID: record claiming to certify the determination record of transition TR-000001 of 2026-09 is not a TRANSITION/確定時刻 record: record_kind='TRANSITION' phase='FORGED-PHASE'\"}]}"
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase-bad-tid setup: crash after confirmation simulates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase-bad-tid: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase-bad-tid: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase-bad-tid: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase-bad-tid: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase-bad-tid: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase-bad-tid: recovery refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase-bad-tid: recovery appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-phase-bad-tid: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': \"COMMIT_TIME_INVALID: record claiming to certify the determination record of transition TR-000004 of 2026-09 is not a TRANSITION/確定時刻 record: record_kind='TRANSITION' phase='FORGED-PHASE'\"}]}"
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': \"COMMIT_TIME_INVALID: record claiming to certify the determination record of transition TR-000001 of 2026-09 is not a TRANSITION/確定時刻 record: record_kind='FORGED-KIND' phase='確定時刻'\"}]}"
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind setup: crash after confirmation simulates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind: recovery refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind: recovery appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': \"COMMIT_TIME_INVALID: record claiming to certify the determination record of transition TR-000004 of 2026-09 is not a TRANSITION/確定時刻 record: record_kind='FORGED-KIND' phase='確定時刻'\"}]}"
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind-bad-tid: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind-bad-tid: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind-bad-tid: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind-bad-tid: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind-bad-tid: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-01-bad-kind-bad-tid: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': \"COMMIT_TIME_INVALID: record claiming to certify the determination record of transition TR-000001 of 2026-09 is not a TRANSITION/確定時刻 record: record_kind='FORGED-KIND' phase='確定時刻'\"}]}"
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind-bad-tid setup: crash after confirmation simulates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind-bad-tid: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind-bad-tid: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind-bad-tid: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind-bad-tid: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind-bad-tid: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind-bad-tid: recovery refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind-bad-tid: recovery appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G14 ct-form-12-bad-kind-bad-tid: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': \"COMMIT_TIME_INVALID: record claiming to certify the determination record of transition TR-000004 of 2026-09 is not a TRANSITION/確定時刻 record: record_kind='FORGED-KIND' phase='確定時刻'\"}]}"
+    },
+    {
+      "case": "G15 ct-null-01: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-01: candidate discovery finds the explicit-null record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-01: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-01: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-01: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-01: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-01: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': \"COMMIT_TIME_INVALID: record claiming to certify the determination record of transition TR-000001 of 2026-09 is not a TRANSITION/確定時刻 record: record_kind='FORGED-KIND' phase='FORGED-PHASE'\"}]}"
+    },
+    {
+      "case": "G15 ct-null-12 setup: crash after confirmation simulates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-12: forged record keeps the chain valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-12: candidate discovery finds the explicit-null record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-12: verified lookup refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-12: eligibility refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-12: ensure refuses instead of appending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-12: ensure appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-12: recovery refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-12: recovery appended nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G15 ct-null-12: run_tick skips the period",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': \"COMMIT_TIME_INVALID: record claiming to certify the determination record of transition TR-000004 of 2026-09 is not a TRANSITION/確定時刻 record: record_kind='FORGED-KIND' phase='FORGED-PHASE'\"}]}"
+    },
+    {
+      "case": "G16 stage0-broken-chain: tampered log still reads as JSON",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "case": "G16 stage0-broken-chain: the store's own verify detects it",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage0-broken-chain: segment_records refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage0-broken-chain: verify_segment refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage0-broken-chain: 0->1 transition refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage0-broken-chain: transition appended nothing, stage stays 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage0-broken-chain: run_tick records the refusal, processes nothing",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': 'TRANSITION_FAILED: record_hash mismatch at seq 4: past record was modified'}]}"
+    },
+    {
+      "case": "G16 stage0-broken-checkpoint: tampered log still reads as JSON",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "case": "G16 stage0-broken-checkpoint: the store's own verify detects it",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage0-broken-checkpoint: segment_records refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage0-broken-checkpoint: verify_segment refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage0-broken-checkpoint: 0->1 transition refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage0-broken-checkpoint: transition appended nothing, stage stays 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage0-broken-checkpoint: run_tick records the refusal, processes nothing",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': 'TRANSITION_FAILED: record count mismatch: log has 9, checkpoint has 14 (tail deletion or truncation)'}]}"
+    },
+    {
+      "case": "G16 stage1-broken setup: period is at stage 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage1: segment_records refuses the broken restored log",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage1: the refusal is the restored chain check",
+      "pass": true,
+      "detail": "record_hash mismatch at seq 4: past record was modified"
+    },
+    {
+      "case": "G16 stage1: verify_segment refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 stage1: read_period refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 healthy stage 0: verify_segment passes",
+      "pass": true,
+      "detail": "{'segment_id': '2026-09', 'stage': 0, 'log_verification': 'PASSED'}"
+    },
+    {
+      "case": "G16 healthy log: 0->1 transition proceeds as before",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G16 healthy stage 1: verify_segment passes",
+      "pass": true,
+      "detail": "{'segment_id': '2026-09', 'stage': 1, 'log_verification': 'PASSED'}"
+    },
+    {
+      "case": "G16 verify_all_segments: healthy passes, broken FAILED",
+      "pass": true,
+      "detail": "{'2026-09': {'segment_id': '2026-09', 'stage': 1, 'log_verification': 'PASSED'}, '2026-10': {'segment_id': '2026-10', 'stage': 0, 'log_verification': 'FAILED', 'reason': 'FailClosedError: record_hash mismatch at seq 2: past record was modified'}}"
+    },
+    {
+      "case": "G17 stage0 race: verified read refuses when the log changes mid-read",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 stage0 race: the genuine log still reads afterwards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 stage1 race setup: period is at stage 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 stage1 race setup: the swapped bundle differs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 stage1 race: segment_records refuses when the bundle changes mid-read",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 stage1 race: the sealed bundle still reads afterwards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 adopt: chain-broken legacy log is refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 adopt: no PASSED adoption was recorded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 close: chain-broken segment refuses to close",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 close: no PASSED close recorded, segment stays CREATED",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 handoff: chain-broken legacy log refuses the boundary judgement",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 handoff: legacy segment was not closed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 invalid JSON: read_all refuses as FailClosedError",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 invalid JSON: segment_records refuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G17 invalid JSON: run_tick records the failure, stage stays 0",
+      "pass": true,
+      "detail": "{'processed': None, 'skipped': [{'segment_id': '2026-09', 'reason': 'TRANSITION_FAILED: log contains a line that is not valid JSON: Expecting value: line 1 column 1 (char 0)'}]}"
+    },
+    {
+      "case": "G18 stage1 scratch setup: period is at stage 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 stage1 scratch setup: the sealed records read back",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "case": "G18 stage1 scratch: log-only swap returns the sealed records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 stage1 scratch: checkpoint-only swap returns the sealed records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 stage1 scratch: pair swap returns the sealed records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 stage1 scratch setup: the scratch log really holds the appended record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 stage1 scratch: appended scratch record is not returned",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 handoff race: an append between judgement and close refuses the handoff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 handoff race setup: the inserted append really landed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 handoff race: the segment was not closed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 handoff race: a later attempt refuses at the boundary judgement",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 handoff race: still not closed after the later attempt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G18 handoff clean: the handoff closes over the judged records",
+      "pass": true,
+      "detail": "[{'closed_at_utc': '2026-09-01T00:00:00Z', 'first_record_ref': {'record_hash': 'ed441a5ee128e2dc4184aba2b6430bd563ca3cd61f08ccfe32100b6ea7b4e5b0', 'seq': 1}, 'handoff_at_utc': '2026-08-31T15:00:00Z', 'last_record_ref': {'record_hash': 'c6d55a1679f9435f4072590e91eaf7248c381eead1943d8d8a986e672e17e407', 'seq': 2}, 'prev_hash': 'f9db6ce50dec9c5df485b5d3f1b7d26f13a913a6c4462c705fb0fd3c91888def', 'record_count': 2, 'record_hash': '4842314326d38750bac3229a85d9bf21953a6f8ee201b0091de1d2837c179846', 'record_kind': 'SEGMENT_CLOSED', 'segment_id': 'LEGACY-0001', 'seq': 2, 'tip_hash': 'c6d55a1679f9435f4072590e91eaf7248c381eead1943d8d8a986e672e17e407', 'verification': 'PASSED'}]"
+    },
+    {
+      "case": "G19 writer-first setup: the writer reached its critical section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G19 writer-first: the handoff waits while the writer holds the lock",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G19 writer-first: the append and the handoff both complete",
+      "pass": true,
+      "detail": "{'stored': {'record_kind': 'ACTION', 'schema_version': 'PHASE-A-RECORD/0.5', 'episode_ref': 'ep-l', 'recorded_at_utc': '2026-08-25T01:00:00Z', 'payload': {'action_description': 'MARKER-ACTION-TEXT', 'actor': 'retention-clerk', 'decision_subject': 'NORMAL_POLICY', 'decision_reason': 'MARKER-REASON', 'performed_at_utc': '2026-08-25T01:00:00Z', 'human_instruction_present': False, 'obligation': 'DUTY'}, 'seq': 3, 'prev_hash': 'c6d55a1679f9435f4072590e91eaf7248c381eead1943d8d8a986e672e17e407', 'record_hash': 'fd421217642305c6565974a035802284f18358d2ce4be13e593771de57104190'}, 'handoff': 'closed'}"
+    },
+    {
+      "case": "G19 writer-first: the handoff closes over the writer's record",
+      "pass": true,
+      "detail": "[{'closed_at_utc': '2026-09-01T00:00:00Z', 'first_record_ref': {'record_hash': 'ed441a5ee128e2dc4184aba2b6430bd563ca3cd61f08ccfe32100b6ea7b4e5b0', 'seq': 1}, 'handoff_at_utc': '2026-08-31T15:00:00Z', 'last_record_ref': {'record_hash': 'fd421217642305c6565974a035802284f18358d2ce4be13e593771de57104190', 'seq': 3}, 'prev_hash': 'f9db6ce50dec9c5df485b5d3f1b7d26f13a913a6c4462c705fb0fd3c91888def', 'record_count': 3, 'record_hash': 'b1d4ab6fa1153d639308cb796554e2e8747ddbd7d25decb64560082146f5f8e5', 'record_kind': 'SEGMENT_CLOSED', 'segment_id': 'LEGACY-0001', 'seq': 2, 'tip_hash': 'fd421217642305c6565974a035802284f18358d2ce4be13e593771de57104190', 'verification': 'PASSED'}]"
+    },
+    {
+      "case": "G19 writer-first: the closed log and SEGMENT_CLOSED agree",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G19 crossing setup: the writer reached its critical section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G19 crossing: the handoff waits while the writer holds the lock",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G19 crossing: the handoff refuses at the boundary judgement once the writer's record is in",
+      "pass": true,
+      "detail": "{'stored': {'record_kind': 'ACTION', 'schema_version': 'PHASE-A-RECORD/0.5', 'episode_ref': 'ep-l', 'recorded_at_utc': '2026-08-31T16:00:00Z', 'payload': {'action_description': 'MARKER-ACTION-TEXT', 'actor': 'retention-clerk', 'decision_subject': 'NORMAL_POLICY', 'decision_reason': 'MARKER-REASON', 'performed_at_utc': '2026-08-31T16:00:00Z', 'human_instruction_present': False, 'obligation': 'DUTY'}, 'seq': 3, 'prev_hash': 'c6d55a1679f9435f4072590e91eaf7248c381eead1943d8d8a986e672e17e407', 'record_hash': 'effe72f4d7d130cfd4d17acece4a44c91ac2e7ea3fdb154631b505e36c5fe659'}, 'handoff_error': FailClosedError('legacy segment holds records at or after the handoff instant')}"
+    },
+    {
+      "case": "G19 crossing: the segment stays open with the writer's record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G19 handoff-first setup: the writer reached the lock with its stale routing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G19 handoff-first: the handoff closes the legacy segment first",
+      "pass": true,
+      "detail": "[{'closed_at_utc': '2026-09-01T00:00:00Z', 'first_record_ref': {'record_hash': 'ed441a5ee128e2dc4184aba2b6430bd563ca3cd61f08ccfe32100b6ea7b4e5b0', 'seq': 1}, 'handoff_at_utc': '2026-08-31T15:00:00Z', 'last_record_ref': {'record_hash': 'c6d55a1679f9435f4072590e91eaf7248c381eead1943d8d8a986e672e17e407', 'seq': 2}, 'prev_hash': 'f9db6ce50dec9c5df485b5d3f1b7d26f13a913a6c4462c705fb0fd3c91888def', 'record_count': 2, 'record_hash': '4842314326d38750bac3229a85d9bf21953a6f8ee201b0091de1d2837c179846', 'record_kind': 'SEGMENT_CLOSED', 'segment_id': 'LEGACY-0001', 'seq': 2, 'tip_hash': 'c6d55a1679f9435f4072590e91eaf7248c381eead1943d8d8a986e672e17e407', 'verification': 'PASSED'}]"
+    },
+    {
+      "case": "G19 handoff-first: the resumed writer did not append to the closed segment",
+      "pass": true,
+      "detail": "{'stored': {'record_kind': 'ACTION', 'schema_version': 'PHASE-A-RECORD/0.5', 'episode_ref': 'ep-l', 'recorded_at_utc': '2026-08-31T16:00:00Z', 'payload': {'action_description': 'MARKER-ACTION-TEXT', 'actor': 'retention-clerk', 'decision_subject': 'NORMAL_POLICY', 'decision_reason': 'MARKER-REASON', 'performed_at_utc': '2026-08-31T16:00:00Z', 'human_instruction_present': False, 'obligation': 'DUTY'}, 'seq': 1, 'prev_hash': '0000000000000000000000000000000000000000000000000000000000000000', 'record_hash': 'bdcf920674aeb237e4b0147b3619e7641cbbcdedffd7e942102c40e6a3c9995d'}}"
+    },
+    {
+      "case": "G19 handoff-first: the record re-routed to the monthly segment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "case": "G19 handoff-first: the closed log and SEGMENT_CLOSED agree",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

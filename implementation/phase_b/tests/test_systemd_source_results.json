@@ -1,0 +1,18 @@
+{
+  "suite": "test_systemd_source",
+  "total": 2,
+  "passed": 2,
+  "all_pass": true,
+  "cases": [
+    {
+      "case": "T-S1 real bus: heartbeat-h1 ActiveState obtained, RUNNING",
+      "pass": true,
+      "detail": "{\"source\": \"systemctl\", \"LoadState\": \"loaded\", \"ActiveState\": \"active\", \"SubState\": \"running\"}"
+    },
+    {
+      "case": "T-S2 unknown unit: determination UNKNOWN, candidate kept",
+      "pass": true,
+      "detail": "rc=0 err='unit phaseb-no-such-unit.service not found via systemctl'"
+    }
+  ]
+}

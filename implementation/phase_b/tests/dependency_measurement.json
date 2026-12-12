@@ -1,0 +1,120 @@
+{
+  "suite": "measure_dependencies",
+  "facts": {
+    "D1_filesystems": {
+      "monitor_record_destination": "~/vestard-ops/impl-lab/primitive-circuit-2026-12-05/implementation/phase_b/runtime",
+      "st_dev": {
+        "monitor_runtime": 94,
+        "heartbeat_h1": 94,
+        "phase_a": 94
+      },
+      "monitor_and_heartbeat_same_filesystem": true,
+      "monitor_and_phase_a_same_filesystem": true,
+      "classification": "SHARED",
+      "note": "A storage failure of this filesystem stops the monitor's recording and heartbeat-h1's pulse together; the gap is then only detectable from outside this filesystem/VM."
+    },
+    "D2_heartbeat_pulse": {
+      "readable": true,
+      "sequence_first": 14992,
+      "sequence_after_65s": 14993,
+      "emitted_first": "2026-12-06T10:59:18.523896Z",
+      "emitted_after_65s": "2026-12-06T11:00:18.524479Z",
+      "advanced": true,
+      "note": "The monitor reads pulse.json read-only as the yardstick of the record contract. If heartbeat-h1 stops, the monitor keeps recording; the yardstick stops advancing, which is itself recorded as a fact (hb_sequence stops changing)."
+    },
+    "D3_systemd": {
+      "is_system_running": {
+        "returncode": 0,
+        "stdout": "running",
+        "stderr": ""
+      },
+      "heartbeat_h1_status": {
+        "returncode": 0,
+        "stdout": "● heartbeat-h1.service - Heartbeat H1 isolated pulse (60s tick, fixed generation)\n     Loaded: loaded (/etc/systemd/system/heartbeat-h1.service; enabled; preset: enabled)\n     Active: active (running) since Sun 2026-12-06 08:10:18 UTC; 2h 50min ago\n   Main PID: 2682 (python3)\n        CPU: 5.014s\n   ",
+        "stderr": ""
+      },
+      "unit_files_present": [
+        "heartbeat-h1-shadow.service",
+        "heartbeat-h1.service"
+      ],
+      "classification": "MEASURED (see note)",
+      "note": "Measured above: the system bus is reachable and heartbeat-h1 is a loaded, active unit (/etc/systemd/system/heartbeat-h1.service). The Phase B checker's systemctl state source is verified read-only against this real unit in test_systemd_source.py. What remains UNVERIFIED is the Phase B units themselves under systemd: they are defined and statically verified only, never installed or enabled (per instructions)."
+    },
+    "D4_runtime_dependencies": {
+      "python": "3.12.3",
+      "python_path": "/usr/bin/python3",
+      "imports": {
+        "monitor.py": [
+          "fcntl",
+          "hashlib",
+          "json",
+          "os",
+          "pathlib",
+          "re",
+          "signals",
+          "sys",
+          "tempfile",
+          "time"
+        ],
+        "checker.py": [
+          "hashlib",
+          "json",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys",
+          "tempfile",
+          "time"
+        ],
+        "signals.py": []
+      },
+      "import_classification": {
+        "monitor.py": {
+          "fcntl": "stdlib",
+          "hashlib": "stdlib",
+          "json": "stdlib",
+          "os": "stdlib",
+          "pathlib": "stdlib",
+          "re": "stdlib",
+          "signals": "bundled_local",
+          "sys": "stdlib",
+          "tempfile": "stdlib",
+          "time": "stdlib"
+        },
+        "checker.py": {
+          "hashlib": "stdlib",
+          "json": "stdlib",
+          "os": "stdlib",
+          "pathlib": "stdlib",
+          "subprocess": "stdlib",
+          "sys": "stdlib",
+          "tempfile": "stdlib",
+          "time": "stdlib"
+        },
+        "signals.py": {}
+      },
+      "stdlib_and_bundled_local_only": true,
+      "third_party_imports": [],
+      "dependency_statement": "monitor.py / checker.py / signals.py depend on nothing beyond the Python standard library and the bundled local module(s) shipped in the same directory (signals); no third-party package is imported",
+      "network_use": "none (no socket/urllib/requests imports)",
+      "shared_with_evaluator": "the Python interpreter and the VM are shared with any future evaluator running in this environment"
+    },
+    "D5_ai_quota": {
+      "monitor_consumes_ai_quota": false,
+      "checker_consumes_ai_quota": false,
+      "basis": "D4: deterministic programs depending only on the standard library and the bundled local module (signals); no model calls, no network",
+      "classification": "SEPARATE",
+      "note": "AI-quota depletion (the evaluator's resource) does not stop the monitor or the checker. The evaluator itself is not implemented in Phase B, so dependence in the other direction (evaluator reading monitor records) is UNVERIFIED until Phase C."
+    },
+    "D6_scheduling_drive": {
+      "monitor_drive": "its own process loop under its own systemd service (phaseb-monitor.service)",
+      "checker_drive": "systemd timer (phaseb-checker.timer, 60s), independent of heartbeat-h1's tick",
+      "heartbeat_tick_role": "read-only yardstick (sequence matching), never a drive source",
+      "classification": "SEPARATE from heartbeat-h1; SHARED with systemd (if systemd stops, the monitor service, the checker timer, and heartbeat-h1's service are all affected)"
+    },
+    "D7_vm": {
+      "classification": "SHARED",
+      "note": "Monitor, checker, heartbeat-h1, and the record destination all live in this one VM. A whole-VM stop is not independently detectable from inside it (B-2's SHARED range, carried unchanged)."
+    }
+  }
+}

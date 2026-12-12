@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the Phase B liveness checker every 60 seconds
+
+[Timer]
+OnBootSec=60
+OnUnitActiveSec=60
+AccuracySec=1
+Unit=phaseb-checker.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,30 @@
+[PASS] S1 three records landed records=3
+[PASS] S1 record spacing is the 60s contract gaps=[60.0, 60.00099992752075]
+[PASS] S1 record schema and versions present 
+[PASS] S1 record carries a stable observation_id 
+[PASS] S1 pulse_source AVAILABLE / NOT_DEPLETED_CONFIRMED after successful reads 
+[PASS] S1 ai_quota stays UNKNOWN/UNKNOWN (no contract) 
+[PASS] S1 context_capacity stays UNKNOWN/UNKNOWN 
+[PASS] S1 evaluator_state NOT_IMPLEMENTED (no evaluator exists in Phase B; distinct from NOT_RUN / UNKNOWN per addendum 5.1) 
+[PASS] S1 hb_sequence present and non-decreasing hb=[14903, 14904, 14905]
+[PASS] S1 monitor log hash chain verifies 
+[PASS] S1 checker RUNNING / NONE {"checker_version": "phaseb-checker/1.0", "checked_at": "2026-12-06T09:33:09.719Z", "monitor_status": "RUNNING", "integrity_ok": true, "quarantined": false, "integrity_error": null, "monitor_chain_ok"
+[PASS] S2 checker records GAP_CANDIDATE while systemd is active {"checker_version": "phaseb-checker/1.0", "checked_at": "2026-12-06T09:34:34.811Z", "monitor_status": "STALE_UNCONFIRMED", "integrity_ok": true, "quarantined": false, "integrity_error": null, "monitor
+[PASS] S2 candidate is not a stop determination STALE_UNCONFIRMED
+[PASS] S3 queued records landed after release records=6
+[PASS] S3 two records are identifiable as late arrivals late seqs=[4, 5]
+[PASS] S3 candidate resolved by appended event {"checker_version": "phaseb-checker/1.0", "checked_at": "2026-12-06T09:36:07.921Z", "monitor_status": "RUNNING", "integrity_ok": true, "quarantined": false, "integrity_error": null, "monitor_chain_ok"
+[PASS] S3 resolution lists both late arrivals, none missing {"event": "GAP_CANDIDATE_RESOLVED", "gap_id": "cand-1", "hash": "5ded605e3aa766b30bf5638c5b69b181ac8046c7a50f95e844bcf0056292322d", "late_arrivals": [4, 5], "prev_hash": "e0b74aec6634cada1c154feec772cd1f26910e8c4a06c4b164d005b86fc233b5", "resolved_at
+[PASS] S3 candidate gap_start equals expected_next_at 2026-12-06T09:34:07.648Z
+[PASS] S4 checker confirms stop via systemd state {"checker_version": "phaseb-checker/1.0", "checked_at": "2026-12-06T09:37:23.013Z", "monitor_status": "STOPPED_CONFIRMED", "integrity_ok": true, "quarantined": false, "integrity_error": null, "monitor
+[PASS] S4 gap_start equals expected_next_at 2026-12-06T09:37:07.648Z
+[PASS] S4 gap timestamps are separated (F-07-3) 
+[PASS] S5 monitor resumed recording records=7
+[PASS] S5 gap closed on resumption {"checker_version": "phaseb-checker/1.0", "checked_at": "2026-12-06T09:37:25.235Z", "monitor_status": "RUNNING", "integrity_ok": true, "quarantined": false, "integrity_error": null, "monitor_chain_ok"
+[PASS] S5 killed window's slot remains still_missing, no late arrivals {"candidate_gap_id": null, "closed_at": "2026-12-06T09:37:25.235Z", "detected_at": "2026-12-06T09:37:23.013Z", "event": "GAP_CLOSED", "expected_next_at": "2026-12-06T09:37:07.648Z", "gap_end": "2026-12-06T09:37:23.257Z", "gap_end_epoch": 1796549843.2
+[PASS] S5 gap_end is the first record after the gap 
+[PASS] S5 gap log hash chain verifies 
+[PASS] S6 checker RUNNING again {"checker_version": "phaseb-checker/1.0", "checked_at": "2026-12-06T09:38:23.346Z", "monitor_status": "RUNNING", "integrity_ok": true, "quarantined": false, "integrity_error": null, "monitor_chain_ok"
+[PASS] final monitor log hash chain verifies 
+[PASS] hb_sequence in last record is current (within 2 ticks) last_hb=14911 pulse=14911
+{"total": 29, "passed": 29, "all_pass": true, "wall_seconds": 435.8}

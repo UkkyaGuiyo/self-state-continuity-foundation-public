@@ -1,0 +1,88 @@
+{
+  "suite": "test_pulse_sequence",
+  "total": 16,
+  "passed": 16,
+  "all_pass": true,
+  "checks": [
+    {
+      "check": "integer sequence accepted",
+      "pass": true,
+      "detail": "kind=explicit_available"
+    },
+    {
+      "check": "zero sequence accepted (non-negative)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "large integer sequence accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "sequence rejected: boolean true",
+      "pass": true,
+      "detail": "kind=unexplained_failure"
+    },
+    {
+      "check": "sequence rejected: boolean false",
+      "pass": true,
+      "detail": "kind=unexplained_failure"
+    },
+    {
+      "check": "sequence rejected: float 1.0",
+      "pass": true,
+      "detail": "kind=unexplained_failure"
+    },
+    {
+      "check": "sequence rejected: float 1.5",
+      "pass": true,
+      "detail": "kind=unexplained_failure"
+    },
+    {
+      "check": "sequence rejected: numeric string",
+      "pass": true,
+      "detail": "kind=unexplained_failure"
+    },
+    {
+      "check": "sequence rejected: negative integer",
+      "pass": true,
+      "detail": "kind=unexplained_failure"
+    },
+    {
+      "check": "sequence rejected: null",
+      "pass": true,
+      "detail": "kind=unexplained_failure"
+    },
+    {
+      "check": "sequence rejected: key missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "sequence rejected: emitted_at_utc missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "pulse rejected: top level is not an object",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "pulse rejected: unparsable JSON",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "rejected sequence classifies as UNKNOWN_CAUSE_FAILURE and changes no axis",
+      "pass": true,
+      "detail": "class=UNKNOWN_CAUSE_FAILURE"
+    },
+    {
+      "check": "valid sequence classifies as RECOVERY",
+      "pass": true,
+      "detail": "class=RECOVERY_SIGNAL"
+    }
+  ]
+}
